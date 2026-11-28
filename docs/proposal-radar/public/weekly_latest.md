@@ -2,7 +2,7 @@
 
 New and recently re-scored proposals. The all-time lists stay in [leaderboard_clowns.md](leaderboard_clowns.md) and [leaderboard_genius.md](leaderboard_genius.md).
 
-Scored in the last 21 days: **0**. Still open in the queue: **459**.
+Scored in the last 21 days: **0**. Still open in the queue: **460**.
 
 ## New ratings
 
@@ -10,6 +10,7 @@ No proposal was scored or re-scored in the last 21 days.
 
 ## In the queue, not scored yet
 
+- “Hij trok mijn rode broek aan, om de politie te misleiden”: autodief (30) dringt woningen binnen tijdens vlucht in Emelgem (2026-11-28)
 - Hij werd steenrijk met bitcoin en noemt Zelensky “een idioot”: dit is Olivier Janssens, de Vlaming die een akkoord heeft over ministaat zonder belastingen (2026-11-28)
 - Zo kan u de besparingen bij zeker 60 gemeenten voelen: “Zwembeurt of verblijf in woonzorgcentrum wordt mogelijk duurder” (2026-11-28)
 - Geen belastingen en eigen rechtbank: Belgische miljardair dichter dan ooit bij ministaatje op Caraïben (2026-11-28)
@@ -24,7 +25,6 @@ No proposal was scored or re-scored in the last 21 days.
 - Conner Rousseau vs. de miljonairs, of waarom de regering-De Wever klinisch dood is: beluister de podcast Tussen Wetstraat en Wall Street (2026-11-27)
 - Nieuwe topman Wereldvoedselprogramma: ‘Over één doel moeten we het toch eens kunnen worden: nooit meer hongersnood’ (2026-11-27)
 - Duizendtal mensen uit cultuur- en welzijnssector manifesteren tegen Vlaamse besparingen (2026-11-27)
-- ‘Als de regering-De Wever nu valt, dan is dat over peanuts’ (2026-11-27)
 
 ## Method
 
