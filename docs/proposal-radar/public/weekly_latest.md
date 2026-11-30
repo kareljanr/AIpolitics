@@ -2,7 +2,7 @@
 
 New and recently re-scored proposals. The all-time lists stay in [leaderboard_clowns.md](leaderboard_clowns.md) and [leaderboard_genius.md](leaderboard_genius.md).
 
-Scored in the last 21 days: **0**. Still open in the queue: **462**.
+Scored in the last 21 days: **0**. Still open in the queue: **464**.
 
 ## New ratings
 
@@ -10,6 +10,8 @@ No proposal was scored or re-scored in the last 21 days.
 
 ## In the queue, not scored yet
 
+- Gok Spaanse premier Sánchez pakt verkeerd uit: conservatieve Partido Popular wint verkiezingen, coalitie met radicaal-rechts lonkt (2026-11-30)
+- Albanese politie zet opnieuw traangas en rubberkogels in tegen betogers op tweede dag antiregeringsprotesten (2026-11-30)
 - Conner Rousseau laat zich van een andere kant zien in ‘Anastasya op een Ander’: “Mijn identiteit is meer dan op wie ik val” (2026-11-29)
 - Netanyahu en formateur Eisenkot bespreken “diepe meningsverschillen”, doorbraak lijkt veraf (2026-11-29)
 - “Hij trok mijn rode broek aan, om de politie te misleiden”: autodief (30) dringt woningen binnen tijdens vlucht in Emelgem (2026-11-28)
@@ -23,8 +25,6 @@ No proposal was scored or re-scored in the last 21 days.
 - Noodregering met bijzondere machten als uitweg uit regeringscrisis? Carl Devos: “Het is er misschien het moment voor” (2026-11-27)
 - Omstreden onderzoeker Nathan Cofnas reageert op verlenging ordemaatregel UGent: “België heeft geen cultuur van vrije meningsuiting” (2026-11-27)
 - Wat als Vooruit maandag niet opdaagt? ‘Dat heeft geen enkel belang’ (2026-11-27)
-- Vlaamse regering is het eens over terugdraaien besparing onthaalouders (2026-11-27)
-- Conner Rousseau vs. de miljonairs, of waarom de regering-De Wever klinisch dood is: beluister de podcast Tussen Wetstraat en Wall Street (2026-11-27)
 
 ## Method
 
