@@ -2,7 +2,7 @@
 
 New and recently re-scored proposals. The all-time lists stay in [leaderboard_clowns.md](leaderboard_clowns.md) and [leaderboard_genius.md](leaderboard_genius.md).
 
-Scored in the last 21 days: **0**. Still open in the queue: **498**.
+Scored in the last 21 days: **0**. Still open in the queue: **504**.
 
 ## New ratings
 
@@ -10,6 +10,12 @@ No proposal was scored or re-scored in the last 21 days.
 
 ## In the queue, not scored yet
 
+- Waarom moet het conclaaf van De Wever met een wit blad beginnen? En is prinses Elisabeth klaar om ceo van België te worden? Beluister de podcast Tussen Wetstraat en Wall Street (2026-12-04)
+- ‘In budgettair conclaaf: en dan?’ (2026-12-04)
+- Rusland gebruikt vals telefoontje tussen Macron en Burnham als motief om Europeanen uit vredesgesprekken te houden (2026-12-04)
+- Vlaanderen keurt plan voor nieuw op- en afrittencomplex E40 in Drongen principieel goed (2026-12-04)
+- Vlaamse regering keurt plan voor herinrichting A8 in Halle principieel goed: werken beginnen in 2029 (2026-12-04)
+- 86 ongevallen in 7 jaar tijd: burgemeester Turnhout is ongevallen op gevaarlijke gewestweg beu (2026-12-04)
 - Waarom uw volgende salariswagen wellicht een maatje kleiner wordt (2026-12-04)
 - Vlaanderen investeert 7 miljoen euro in Overkop-huizen, maar controle op besteding schiet tekort (2026-12-04)
 - Wandelen bij winters weer? Zo hoeven koude, wind en regen geen spelbreker te zijn (2026-12-04)
@@ -19,12 +25,6 @@ No proposal was scored or re-scored in the last 21 days.
 - De Wever en Vooruit zorgen voor chaos in de Kamer: ‘Het is weer een warboel’ (2026-12-04)
 - Vooruit wil dan toch verder onderhandelen over begroting, Rousseau: "Als premier in conclaaf wil, zullen we gaan" (2026-12-04)
 - Kasteel van Heers gestabiliseerd met 10 miljoen subsidie, Herita zoekt investeerders voor rest van restauratie (2026-12-04)
-- Na chaotische dag in de Wetstraat groeit binnen de regering kritiek op premier De Wever: "Vooral op zijn rol als manager" (2026-12-04)
-- Speelplein, moestuinen en straatfitness: heraanleg Maximiliaanpark in Noordwijk Brussel van start gegaan (2026-12-04)
-- India gaat parlement fors uitbreiden, maar critici vrezen machtsgreep door premier Modi (2026-12-04)
-- 🎧 Premier De Wever doet straks finaal voorstel: wat te verwachten? “Wantrouwen blijft groot” (2026-12-03)
-- Dit zijn de 3 absolute vertrouwelingen van Conner Rousseau: “Hij is de eerste die Conner belt als er met Bart De Wever is gesproken” (2026-12-03)
-- “Belastingdienst is van plan onderzoek te voeren”: zo vermijd je dat je 4.000 euro meer betaalt voor je huis nu registratierechten op 1 januari stijgen (2026-12-03)
 
 ## Method
 
