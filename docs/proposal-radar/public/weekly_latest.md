@@ -2,7 +2,7 @@
 
 New and recently re-scored proposals. The all-time lists stay in [leaderboard_clowns.md](leaderboard_clowns.md) and [leaderboard_genius.md](leaderboard_genius.md).
 
-Scored in the last 21 days: **0**. Still open in the queue: **513**.
+Scored in the last 21 days: **0**. Still open in the queue: **515**.
 
 ## New ratings
 
@@ -10,6 +10,8 @@ No proposal was scored or re-scored in the last 21 days.
 
 ## In the queue, not scored yet
 
+- Einde van premierschap Netanyahu in zicht: oud-legerchef Eisenkot heeft regering in Israël gevormd (2026-12-07)
+- Is dit het politieke einde van 'King Bibi', de langstzittende premier van Israël? (2026-12-07)
 - Moet De Lijn-topvrouw Ann Schoubs opstappen? ‘Dit is een grote waarschuwing voor Vlaamse topambtenaren’ (2026-12-06)
 - Na Antwerpen herbekijkt ook Gent zijn lidmaatschap van VVSG: "Het is niet goedkoop" (2026-12-06)
 - Minister Depraetere investeert in noodwoningen voor wie dakloos dreigt te worden (2026-12-06)
@@ -23,8 +25,6 @@ No proposal was scored or re-scored in the last 21 days.
 - ‘In budgettair conclaaf: en dan?’ (2026-12-04)
 - Rusland gebruikt vals telefoontje tussen Macron en Burnham als motief om Europeanen uit vredesgesprekken te houden (2026-12-04)
 - Vlaanderen keurt plan voor nieuw op- en afrittencomplex E40 in Drongen principieel goed (2026-12-04)
-- Vlaamse regering keurt plan voor herinrichting A8 in Halle principieel goed: werken beginnen in 2029 (2026-12-04)
-- 86 ongevallen in 7 jaar tijd: burgemeester Turnhout is ongevallen op gevaarlijke gewestweg beu (2026-12-04)
 
 ## Method
 
