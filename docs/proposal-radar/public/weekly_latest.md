@@ -2,7 +2,7 @@
 
 New and recently re-scored proposals. The all-time lists stay in [leaderboard_clowns.md](leaderboard_clowns.md) and [leaderboard_genius.md](leaderboard_genius.md).
 
-Scored in the last 21 days: **0**. Still open in the queue: **515**.
+Scored in the last 21 days: **0**. Still open in the queue: **525**.
 
 ## New ratings
 
@@ -10,21 +10,21 @@ No proposal was scored or re-scored in the last 21 days.
 
 ## In the queue, not scored yet
 
+- Rousseau dreigt, Mahdi telt en Bouchez fopt de pers: waarom elke partij voor begrotingsconclaaf toch nog even in de spotlight wou staan (2026-12-07)
+- Toekomstige ECB-topman roept eurolanden op tot sanering begrotingen (2026-12-07)
+- Ex-voorzitter OCMW Anderlecht Mustapha Akouz maakt overstap naar MR (2026-12-07)
+- Demir bereikt voorlopig akkoord over langverwacht loopbaanpact voor leraren (2026-12-07)
+- Begrotingsconclaaf van start in Lambermont (2026-12-07)
+- ‘Het is me gelukt’: Gadi Eisenkot vormt op de valreep een fragiele Israëlische regering (2026-12-07)
+- Factcheck: is 70 procent van de woningen in Vlaanderen klaar voor een warmtepomp, zoals Melissa Depraetere beweert? (2026-12-07)
+- ZOO Antwerpen en Planckendael ontslaan samen 9 medewerkers: gevolg van besparingen door Vlaamse overheid (2026-12-07)
+- Wetsartsen dreigen met acties tegen hervormingsplannen: "Parketten riskeren zonder wetsarts te vallen" (2026-12-07)
+- Krakers verlaten leegstaand kantorencomplex in Vilvoorde na burgemeestersbesluit: "Gebouw grondiger sluiten" (2026-12-07)
 - Einde van premierschap Netanyahu in zicht: oud-legerchef Eisenkot heeft regering in Israël gevormd (2026-12-07)
 - Is dit het politieke einde van 'King Bibi', de langstzittende premier van Israël? (2026-12-07)
 - Moet De Lijn-topvrouw Ann Schoubs opstappen? ‘Dit is een grote waarschuwing voor Vlaamse topambtenaren’ (2026-12-06)
 - Na Antwerpen herbekijkt ook Gent zijn lidmaatschap van VVSG: "Het is niet goedkoop" (2026-12-06)
 - Minister Depraetere investeert in noodwoningen voor wie dakloos dreigt te worden (2026-12-06)
-- Na Antwerpen overweegt ook Gent uit Vereniging van Vlaamse Steden en Gemeenten te stappen: “Duur lidmaatschap, en wat krijgen we in de plaats?” (2026-12-06)
-- Hoe overleef je een conclaaf? Oudgedienden Johan Vande Lanotte (71) en Louis Tobback (88) adviseren De Wever: “Zorg voor lekker eten tussendoor” (2026-12-05)
-- ‘Onbetaald werk van onschatbare waarde: vrijwilligers zijn geen vangnet voor besparingen’ (2026-12-05)
-- Zijn afspraak met de geschiedenis: Bart De Wever op ‘Hertoginnedal’ (2026-12-05)
-- Politie en vrijwilligers geven inwoners tips tegen online oplichting op markt van Lier: "Ouderen zijn moeilijk bereikbaar" (2026-12-05)
-- "Misplaatste arrogantie": Antwerpen stapt uit Vereniging van Vlaamse Steden en Gemeenten (2026-12-05)
-- Waarom moet het conclaaf van De Wever met een wit blad beginnen? En is prinses Elisabeth klaar om ceo van België te worden? Beluister de podcast Tussen Wetstraat en Wall Street (2026-12-04)
-- ‘In budgettair conclaaf: en dan?’ (2026-12-04)
-- Rusland gebruikt vals telefoontje tussen Macron en Burnham als motief om Europeanen uit vredesgesprekken te houden (2026-12-04)
-- Vlaanderen keurt plan voor nieuw op- en afrittencomplex E40 in Drongen principieel goed (2026-12-04)
 
 ## Method
 
