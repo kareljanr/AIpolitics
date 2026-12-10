@@ -2,7 +2,7 @@
 
 New and recently re-scored proposals. The all-time lists stay in [leaderboard_clowns.md](leaderboard_clowns.md) and [leaderboard_genius.md](leaderboard_genius.md).
 
-Scored in the last 21 days: **0**. Still open in the queue: **541**.
+Scored in the last 21 days: **0**. Still open in the queue: **549**.
 
 ## New ratings
 
@@ -10,6 +10,14 @@ No proposal was scored or re-scored in the last 21 days.
 
 ## In the queue, not scored yet
 
+- Nu voor echt? Fyre Festival maakt comeback: berucht festival verhuist dit keer naar Fiji (2026-12-10)
+- Premier De Wever blijft achter Verlinden staan: “Geen reden om aan haar persoonlijke integriteit te twijfelen” (2026-12-10)
+- Wie is Gadi Eisenkot, de nieuwe premier van Israël die Benjamin Netanyahu van de macht verdrijft? (2026-12-10)
+- Hongaarse inlichtingendiensten bespioneerden illegaal tegenstanders van Orbán (2026-12-10)
+- Verbod op de schop: vanaf 2027 opnieuw sigaretten te koop bij Colruyt en Aldi (2026-12-10)
+- Stad Vilvoorde wil extra belasting op grote evenementen: "Zeker geen Horstbelasting" (2026-12-10)
+- Organisator van WK veldrijden 2021 in Oostende voor rechtbank voor subsidiefraude (2026-12-10)
+- Witte woede bij bijzondere jeugdzorg in Turnhout: lakens en T-shirt tegen geplande besparingen (2026-12-10)
 - Netanyahu roept aanhangers op om "te vechten" als Eisenkot premier wordt (2026-12-09)
 - We wandelen honderden kilometers per jaar, maar hoe doe je dat zonder last te hebben van koude tenen, blaren en blessures? (2026-12-09)
 - Vakbonden De Lijn: “Minister De Ridder geeft impliciet toe dat evaluatie van CEO negatief is” (2026-12-09)
@@ -17,14 +25,6 @@ No proposal was scored or re-scored in the last 21 days.
 - “Premier De Wever presenteert nieuwe begrotingstabel tijdens conclaaf” (2026-12-09)
 - Spaarrekening op slot en maximumbedrag voor overschrijvingen: 6 preventieve maatregelen van banken tegen fraude (2026-12-09)
 - ‘Conclaaf of niet, een begroting is geen kwestie van goddelijke voorzienigheid’ (2026-12-09)
-- Provincie verkoopt kappersschool Oudenaarde voor 300.000 euro onder de geschatte waarde (2026-12-09)
-- Al 140 miljoen euro aan bouwprojecten op campus Limburg DC in Diepenbeek: "Nu nog grote bedrijven aantrekken" (2026-12-09)
-- Ieperse schepen in opspraak voor gebruik van pesticiden op zijn landbouwbedrijf (2026-12-09)
-- Waarom de Jambon-bon goed zou zijn voor uw portefeuille én de Belgische staatskas (2026-12-08)
-- Franse regering omzeilt parlement voor goedkeuring begroting, motie van wantrouwen dreigt (2026-12-08)
-- Pragmatisch in België, radicaal in Europa: de dubbele bocht van het Vlaams Belang (2026-12-08)
-- Hoe de CD&V-invloed verder taant: Antwerpen stapt uit de VVSG, Gent twijfelt (2026-12-08)
-- Partijvoorzitters beëindigen begrotingsoverleg en hervatten dinsdagochtend (2026-12-08)
 
 ## Method
 
