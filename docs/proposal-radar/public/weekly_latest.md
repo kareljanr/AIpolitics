@@ -2,7 +2,7 @@
 
 New and recently re-scored proposals. The all-time lists stay in [leaderboard_clowns.md](leaderboard_clowns.md) and [leaderboard_genius.md](leaderboard_genius.md).
 
-Scored in the last 21 days: **0**. Still open in the queue: **585**.
+Scored in the last 21 days: **0**. Still open in the queue: **592**.
 
 ## New ratings
 
@@ -10,6 +10,13 @@ No proposal was scored or re-scored in the last 21 days.
 
 ## In the queue, not scored yet
 
+- Nieuwe tegenslag voor Arizona: Raad van State vernietigt centralisatie van Kinderkankerzorg (2026-12-16)
+- Grondwetspecialist: ‘De Wever kan zijn Vooruit-ministers perfect ontslaan’ (2026-12-16)
+- Premier gaat pas donderdag naar de Kamer, Vooruit én Anders stemmen niet mee met de oppositie (2026-12-16)
+- Oud-premier Elio Di Rupo: ‘Bouchez komt voortdurend tussenbeide in het regeringswerk. Bij mij was het niet waar geweest’ (2026-12-16)
+- Antwerps besparingsplan van 563 miljoen euro goedgekeurd (2026-12-16)
+- Wat kost de val van de regering België, en zal Europa ons land dwingen om te besparen? (2026-12-16)
+- Beringen behoudt investering in nieuwe gebouwen en scholen: verloren Vlaams geld opgevangen met extra opbrengst uit personenbelasting en opcentiemen (2026-12-16)
 - Rousseau haalt uit naar coalitiepartners na onenigheid over premie voor langdurig zieken: “Bij mijn vader is uitgezaaide botkanker vastgesteld” (2026-12-15)
 - Waar liep het mis voor Bart De Wever? ‘Hij is gewoon niet de beste onderhandelaar’ (2026-12-15)
 - Waarom hebben we de begrotingstabel van zaterdag 1 uur nog niet? (2026-12-15)
@@ -18,13 +25,6 @@ No proposal was scored or re-scored in the last 21 days.
 - Investering van 6,4 miljoen euro in Flageygebouw Brussel, vzw Flagey blijft tot 2042 (2026-12-15)
 - Parket eist tot 3 jaar cel voor miljoenenroof op BruCargo: dieven laden vrachtwagens vol met iPads en MacBooks (2026-12-15)
 - Antwerpen pakt spijbelaars en schooluitval aan met aparte medewerkers: "Gaan aanbellen bij ouders thuis" (2026-12-15)
-- Vlaanderen keurt 11 bosprojecten in Oost-Vlaanderen goed: 27,8 hectare nieuw bos (2026-12-15)
-- Roken en vapen binnenkort verboden in Antwerpse groen- en recreatiedomeinen: "Volgende generatie rookvrij laten opgroeien" (2026-12-15)
-- Nieuwe Israëlische premier wil snel op bezoek bij Trump, groen licht voor onderzoek naar aanslagen 7 oktober (2026-12-13)
-- EXCLUSIEVE FLITSPEILING. Vooruit betaalt de rekening voor regeringsval terwijl Bart De Wever vertrouwen behoudt (2026-12-13)
-- Ook Kamervoorzitter De Roover (N-VA) geen fan van nieuwe verkiezingen: “Zou bijkomend tijdverlies met zich meebrengen” (2026-12-13)
-- Verdeeldheid is groot: duizenden demonstranten voor en tegen nieuwe Israëlische regering (2026-12-12)
-- KIJK. De Wever in videoboodschap over ontslag: “Ik wilde het rotten doen stoppen” (2026-12-12)
 
 ## Method
 
