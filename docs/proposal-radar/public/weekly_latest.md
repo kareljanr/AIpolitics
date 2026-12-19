@@ -2,7 +2,7 @@
 
 New and recently re-scored proposals. The all-time lists stay in [leaderboard_clowns.md](leaderboard_clowns.md) and [leaderboard_genius.md](leaderboard_genius.md).
 
-Scored in the last 21 days: **0**. Still open in the queue: **623**.
+Scored in the last 21 days: **0**. Still open in the queue: **624**.
 
 ## New ratings
 
@@ -10,6 +10,7 @@ No proposal was scored or re-scored in the last 21 days.
 
 ## In the queue, not scored yet
 
+- Maldegem investeert komende jaren 75 miljoen in rioleringen, centrumparking en jeugdlokalen (2026-12-19)
 - Burgemeester Els van Doesburg (N-VA) over 2026 én 2027: “Bart De Wever op deze stoel volgend jaar? Antwerpen zal het nog even met mij moeten doen” (2026-12-19)
 - Vlaanderen keurt subsidie van 2,5 miljoen euro goed voor vereniging van West-Vlaamse kunstenfestivals (2026-12-19)
 - Kluisbergen steekt Vlaamse energieplannen in de kast: "Als ze ons geld afpakken, willigen we de eisen niet in" (2026-12-19)
@@ -24,7 +25,6 @@ No proposal was scored or re-scored in the last 21 days.
 - ‘De uitdaging van de begroting gaat over veel meer dan 10 miljard’ (2026-12-18)
 - Van berichtjes tussen Europese leiders tot gesprekken in de fitness: Nederlandse premier geeft inkijk achter schermen van G20 (2026-12-18)
 - Bewoners Willebroek-Noord bezorgd over roet uit fabriek: "Witte kippen zien na een tijdje helemaal grijs" (2026-12-18)
-- KIJK. “Verkiezingen”: De Wever mompelt in de Kamer wat hij écht wil als de microfoon uitstaat (2026-12-17)
 
 ## Method
 
