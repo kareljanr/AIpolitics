@@ -2,7 +2,7 @@
 
 New and recently re-scored proposals. The all-time lists stay in [leaderboard_clowns.md](leaderboard_clowns.md) and [leaderboard_genius.md](leaderboard_genius.md).
 
-Scored in the last 21 days: **0**. Still open in the queue: **626**.
+Scored in the last 21 days: **0**. Still open in the queue: **627**.
 
 ## New ratings
 
@@ -10,6 +10,7 @@ No proposal was scored or re-scored in the last 21 days.
 
 ## In the queue, not scored yet
 
+- Britse premier wil dat gespin over koning Charles stopt (2026-12-20)
 - Brugge begraaft symbolisch oudste kaart van Vlaanderen uit protest tegen Vlaamse besparingen (2026-12-20)
 - Duizenden Israëli's betogen tegen nieuwe regering-Eisenkot, Netanyahu roept op tot meer protest (2026-12-20)
 - Maldegem investeert komende jaren 75 miljoen in rioleringen, centrumparking en jeugdlokalen (2026-12-19)
@@ -24,7 +25,6 @@ No proposal was scored or re-scored in the last 21 days.
 - Vorige week stonden we aan rand afgrond en nu gaat het ineens over de staatshervorming: hoezo? (2026-12-18)
 - Nationale Bank trekt aan alarmbel na val regering: “Niet 10, maar 25 miljard euro nodig” (2026-12-18)
 - Gouverneur Wunsch: ‘Het geld is op, de volgende regering moet op zoek naar 25 miljard’ (2026-12-18)
-- ‘De uitdaging van de begroting gaat over veel meer dan 10 miljard’ (2026-12-18)
 
 ## Method
 
