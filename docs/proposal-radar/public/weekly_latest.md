@@ -2,7 +2,7 @@
 
 New and recently re-scored proposals. The all-time lists stay in [leaderboard_clowns.md](leaderboard_clowns.md) and [leaderboard_genius.md](leaderboard_genius.md).
 
-Scored in the last 21 days: **0**. Still open in the queue: **624**.
+Scored in the last 21 days: **0**. Still open in the queue: **626**.
 
 ## New ratings
 
@@ -10,6 +10,8 @@ No proposal was scored or re-scored in the last 21 days.
 
 ## In the queue, not scored yet
 
+- Brugge begraaft symbolisch oudste kaart van Vlaanderen uit protest tegen Vlaamse besparingen (2026-12-20)
+- Duizenden Israëli's betogen tegen nieuwe regering-Eisenkot, Netanyahu roept op tot meer protest (2026-12-20)
 - Maldegem investeert komende jaren 75 miljoen in rioleringen, centrumparking en jeugdlokalen (2026-12-19)
 - Burgemeester Els van Doesburg (N-VA) over 2026 én 2027: “Bart De Wever op deze stoel volgend jaar? Antwerpen zal het nog even met mij moeten doen” (2026-12-19)
 - Vlaanderen keurt subsidie van 2,5 miljoen euro goed voor vereniging van West-Vlaamse kunstenfestivals (2026-12-19)
@@ -23,8 +25,6 @@ No proposal was scored or re-scored in the last 21 days.
 - Nationale Bank trekt aan alarmbel na val regering: “Niet 10, maar 25 miljard euro nodig” (2026-12-18)
 - Gouverneur Wunsch: ‘Het geld is op, de volgende regering moet op zoek naar 25 miljard’ (2026-12-18)
 - ‘De uitdaging van de begroting gaat over veel meer dan 10 miljard’ (2026-12-18)
-- Van berichtjes tussen Europese leiders tot gesprekken in de fitness: Nederlandse premier geeft inkijk achter schermen van G20 (2026-12-18)
-- Bewoners Willebroek-Noord bezorgd over roet uit fabriek: "Witte kippen zien na een tijdje helemaal grijs" (2026-12-18)
 
 ## Method
 
