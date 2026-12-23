@@ -2,7 +2,7 @@
 
 New and recently re-scored proposals. The all-time lists stay in [leaderboard_clowns.md](leaderboard_clowns.md) and [leaderboard_genius.md](leaderboard_genius.md).
 
-Scored in the last 21 days: **0**. Still open in the queue: **659**.
+Scored in the last 21 days: **0**. Still open in the queue: **667**.
 
 ## New ratings
 
@@ -10,6 +10,14 @@ No proposal was scored or re-scored in the last 21 days.
 
 ## In the queue, not scored yet
 
+- Twee op de drie Belgen steunen hogere belastingen op grote vermogens (maar er zijn twijfels over de uitvoering) (2026-12-23)
+- Amerikaanse ambassadeur hint op inmenging oorlogsminister VS na ruzie met Vlaams Belang: “Ik verwacht dat er een tweet komt” (2026-12-23)
+- Isolde Van den Eynde: “Nu Vlaams Belang geviseerd wordt, is het wel chantage door een bondgenoot” (2026-12-23)
+- Analyse van KULeuven: twee op drie Belgen steunen hogere belastingen op grote vermogens (2026-12-23)
+- Waarom Bart De Wever liever zwijgt over een grondwetsherziening (2026-12-23)
+- 2 op de 3 Belgen willen hogere belasting op grote vermogens, stelt onderzoek KU Leuven (2026-12-23)
+- Tot 8.000 euro voor eigenaars die leegstaande woning sociaal verhuren: "Wachtlijst verkleinen én leegstand in Asse verminderen" (2026-12-23)
+- Hongarije ontvangt op valreep 'kerstgeschenk': miljarden euro's uit coronafonds die geblokkeerd waren zolang Orbán premier was (2026-12-23)
 - Nvidia-chips gevonden in Iraanse drones die Amerikaanse troepen aanvielen (2026-12-23)
 - Vuurwerk verboden in 8 op 10 gemeenten, maar in één provincie gaan opvallend veel pijlen de lucht in: hoe zit het in jouw woonplaats? (2026-12-23)
 - Rookverbod in het park: ‘Het wordt meer en meer een plek waar iedereen bespied en beboet kan worden’ (2026-12-23)
@@ -17,14 +25,6 @@ No proposal was scored or re-scored in the last 21 days.
 - Bisdom Brugge hertekent parochies in West-Vlaanderen rond 20 centrale kerken: "We willen niet besparen, maar zuurstof geven" (2026-12-23)
 - Belangrijke som voor tunnelwerken: federale regering keurt 286 miljoen goed voor Brussel (2026-12-23)
 - Wetteren stuurt sportinvesteringen bij: kleinere projecten en lichte vertraging (2026-12-23)
-- Lubbeek bespaart op kleine uitgaven: geen som geld cadeau meer bij gouden huwelijk, wel extra vieringen voor senioren (2026-12-23)
-- Hoe Bouchez en Jambon zo plots de hoop op een doorstart van de regering weer doen oplaaien (2026-12-22)
-- Na de val van zijn regering: heeft Bart De Wever nog een laatste zet achter de hand? “Hij laat tot op het einde openingen voor wie van goede wil is” (2026-12-22)
-- Van huisarresten tot inzet van pepperballgeweer: zo willen steden en gemeenten rellen tijdens oudejaarsnacht voorkomen (2026-12-22)
-- Amerikaanse ambassadeur verhoogt druk op België over F-35’s: “België, let op” (2026-12-22)
-- “Trump heeft het helemaal gehad met Netanyahu”: Koert Debeuf over eerste ontmoeting tussen Trump en Eisenkot vanavond (2026-12-22)
-- Na MR wil ook PS niet weten van staatshervorming: “Uiterst schadelijk voor België” (2026-12-22)
-- Wie zijn de jonge Israëli’s die in Tel Aviv keet schoppen tegen de nieuwe regering? (2026-12-22)
 
 ## Method
 
