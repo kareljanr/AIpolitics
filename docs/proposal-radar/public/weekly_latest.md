@@ -2,7 +2,7 @@
 
 New and recently re-scored proposals. The all-time lists stay in [leaderboard_clowns.md](leaderboard_clowns.md) and [leaderboard_genius.md](leaderboard_genius.md).
 
-Scored in the last 21 days: **0**. Still open in the queue: **671**.
+Scored in the last 21 days: **0**. Still open in the queue: **672**.
 
 ## New ratings
 
@@ -10,6 +10,7 @@ No proposal was scored or re-scored in the last 21 days.
 
 ## In the queue, not scored yet
 
+- LIVE. Jeremy Doku en Manchester City gaan op bezoek bij Newcastle van Matias Fernandez-Pardo (2026-12-25)
 - Kersttoespraak als bolwassing voor de politiek? Twee Wetstraatwatchers over overeenkomst met discours van de premier (2026-12-24)
 - Koning spaart kritiek op politici niet na mislukking begrotingsgesprekken: "Collectief falen had vermeden kunnen worden" (2026-12-24)
 - Ondanks besparingen Vlaamse overheid: Middelkerke investeert komende jaren ruim 20 miljoen extra (2026-12-24)
@@ -24,7 +25,6 @@ No proposal was scored or re-scored in the last 21 days.
 - Hongarije ontvangt op valreep 'kerstgeschenk': miljarden euro's uit coronafonds die geblokkeerd waren zolang Orbán premier was (2026-12-23)
 - Nvidia-chips gevonden in Iraanse drones die Amerikaanse troepen aanvielen (2026-12-23)
 - Vuurwerk verboden in 8 op 10 gemeenten, maar in één provincie gaan opvallend veel pijlen de lucht in: hoe zit het in jouw woonplaats? (2026-12-23)
-- Rookverbod in het park: ‘Het wordt meer en meer een plek waar iedereen bespied en beboet kan worden’ (2026-12-23)
 
 ## Method
 
