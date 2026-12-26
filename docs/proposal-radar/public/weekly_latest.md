@@ -2,7 +2,7 @@
 
 New and recently re-scored proposals. The all-time lists stay in [leaderboard_clowns.md](leaderboard_clowns.md) and [leaderboard_genius.md](leaderboard_genius.md).
 
-Scored in the last 21 days: **0**. Still open in the queue: **674**.
+Scored in the last 21 days: **0**. Still open in the queue: **675**.
 
 ## New ratings
 
@@ -10,6 +10,7 @@ No proposal was scored or re-scored in the last 21 days.
 
 ## In the queue, not scored yet
 
+- Opnieuw massaal protest tegen Israëlische regering: betogers doorbreken dranghekken en blokkeren snelweg (2026-12-26)
 - Ex-premier Netanyahu roept opnieuw op tot protest tegen regering (2026-12-26)
 - Dave Sinardet, Ive Marx en Stijn Baert over de regering-De Wever: ‘Wij allemaal zijn de grootste verliezers’ (2026-12-26)
 - LIVE. Jeremy Doku en Manchester City gaan op bezoek bij Newcastle van Matias Fernandez-Pardo (2026-12-25)
@@ -24,7 +25,6 @@ No proposal was scored or re-scored in the last 21 days.
 - Waarom Bart De Wever liever zwijgt over een grondwetsherziening (2026-12-23)
 - 2 op de 3 Belgen willen hogere belasting op grote vermogens, stelt onderzoek KU Leuven (2026-12-23)
 - Tot 8.000 euro voor eigenaars die leegstaande woning sociaal verhuren: "Wachtlijst verkleinen én leegstand in Asse verminderen" (2026-12-23)
-- Hongarije ontvangt op valreep 'kerstgeschenk': miljarden euro's uit coronafonds die geblokkeerd waren zolang Orbán premier was (2026-12-23)
 
 ## Method
 
