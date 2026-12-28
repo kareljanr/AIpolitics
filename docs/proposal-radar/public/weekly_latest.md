@@ -2,7 +2,7 @@
 
 New and recently re-scored proposals. The all-time lists stay in [leaderboard_clowns.md](leaderboard_clowns.md) and [leaderboard_genius.md](leaderboard_genius.md).
 
-Scored in the last 21 days: **0**. Still open in the queue: **676**.
+Scored in the last 21 days: **0**. Still open in the queue: **679**.
 
 ## New ratings
 
@@ -10,6 +10,9 @@ No proposal was scored or re-scored in the last 21 days.
 
 ## In the queue, not scored yet
 
+- Van roetpieten tot warmtepompen: dit zijn de twaalf opmerkelijkste factchecks van 2026 (2026-12-28)
+- Tom uit Aartselaar maakt videogame over Antwerpse huisarresten op oudjaar: "Het is een kat-en-muisspel" (2026-12-28)
+- Nog altijd geen buitenbassin voor dolfijnen in Boudewijn Seapark: minister Weyts dreigt met maatregelen (2026-12-28)
 - Malediven trekken verbod op kerst- en nieuwjaarsvieringen na enkele dagen in (2026-12-27)
 - Opnieuw massaal protest tegen Israëlische regering: betogers doorbreken dranghekken en blokkeren snelweg (2026-12-26)
 - Ex-premier Netanyahu roept opnieuw op tot protest tegen regering (2026-12-26)
@@ -22,9 +25,6 @@ No proposal was scored or re-scored in the last 21 days.
 - Twee op de drie Belgen steunen hogere belastingen op grote vermogens (maar er zijn twijfels over de uitvoering) (2026-12-23)
 - Amerikaanse ambassadeur hint op inmenging oorlogsminister VS na ruzie met Vlaams Belang: “Ik verwacht dat er een tweet komt” (2026-12-23)
 - Isolde Van den Eynde: “Nu Vlaams Belang geviseerd wordt, is het wel chantage door een bondgenoot” (2026-12-23)
-- Analyse van KULeuven: twee op drie Belgen steunen hogere belastingen op grote vermogens (2026-12-23)
-- Waarom Bart De Wever liever zwijgt over een grondwetsherziening (2026-12-23)
-- 2 op de 3 Belgen willen hogere belasting op grote vermogens, stelt onderzoek KU Leuven (2026-12-23)
 
 ## Method
 
