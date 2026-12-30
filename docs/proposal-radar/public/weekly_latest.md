@@ -2,7 +2,7 @@
 
 New and recently re-scored proposals. The all-time lists stay in [leaderboard_clowns.md](leaderboard_clowns.md) and [leaderboard_genius.md](leaderboard_genius.md).
 
-Scored in the last 21 days: **0**. Still open in the queue: **694**.
+Scored in the last 21 days: **0**. Still open in the queue: **701**.
 
 ## New ratings
 
@@ -10,6 +10,13 @@ No proposal was scored or re-scored in the last 21 days.
 
 ## In the queue, not scored yet
 
+- Gouden racket en 5,6 miljoen euro rijker: Lorenzo Musetti passeert langs de kassa na stunt tegen Novak Djokovic in Six Kings Slam in Saoedi-Arabië (2026-12-30)
+- Franse Grondwettelijke Raad keurt begroting voor 2027 grotendeels goed (2026-12-30)
+- Meer en meer huisartsen deconventioneren zich: bijna 60 procent overweegt officiële tarieven los te laten (2026-12-30)
+- Bij N-VA kijkt niet iedereen reikhalzend uit naar vervroegde verkiezingen (2026-12-30)
+- Tarieven bij Brusselse vervoersmaatschappij MIVB stijgen op 1 februari (2026-12-30)
+- Vlaamse Visveiling ziet aanvoer en omzet dalen in Zeebrugge en Oostende: zeekat, pijlinktvis en octopus meest gevangen in 2026 (2026-12-30)
+- Antibiotica voortaan per pilletje: waarom zijn apothekers bezorgd en hoe doen onze buurlanden het? (2026-12-30)
 - Doorstart van Arizona of vervroegde verkiezingen? "We gaan naar verkiezingen, de vraag is alleen wanneer" (2026-12-30)
 - Centrum voor Cybersecurity komt onder bevoegdheid van minister van Binnenlandse Zaken en krijgt 5 miljoen euro extra (2026-12-30)
 - Netanyahu weigert residentie premier te verlaten: beveiliging nieuwe woning zou nog niet in orde zijn (2026-12-29)
@@ -18,13 +25,6 @@ No proposal was scored or re-scored in the last 21 days.
 - Na de ‘nee’ uit Bali staat N-VA voor beslissende keuze: ‘De Wever moet kleur bekennen’ (2026-12-29)
 - Allerlaatste poging én "voorbode van heel lelijke campagne"? Carl Devos analyseert 'nee' van Vooruit (2026-12-29)
 - 100.000 euro subsidie voor therapietuin in Leuven: "Overprikkelde jongeren kunnen hier tot rust komen" (2026-12-29)
-- Autokeuring straks ook mogelijk in garage: ook nieuwe hervormingen voor examencentra (2026-12-29)
-- Spaanse koning draagt Feijóo voor als premier, rechtspopulistische partij Vox belooft steun (2026-12-29)
-- Vooruit wijst nieuw begrotingsvoorstel De Wever af (2026-12-29)
-- Brasschaat telt na Antwerpen de meeste meldingen van vuurwerkoverlast bij meldpunt Oscare: "Veel lawaai en veel afval" (2026-12-29)
-- Garages mogen binnenkort auto’s keuren, ook rijexamens worden hervormd (2026-12-29)
-- Vooruit wijst nieuw begrotingsvoorstel De Wever af: "Licht in Wetstraat 16 is stilaan aan het doven" (2026-12-29)
-- Minder op index, btw terug op tafel: De Wever doet nieuw voorstel om Vooruit weer aan boord te krijgen (2026-12-29)
 
 ## Method
 
