@@ -2,7 +2,7 @@
 
 New and recently re-scored proposals. The all-time lists stay in [leaderboard_clowns.md](leaderboard_clowns.md) and [leaderboard_genius.md](leaderboard_genius.md).
 
-Scored in the last 21 days: **0**. Still open in the queue: **701**.
+Scored in the last 21 days: **0**. Still open in the queue: **704**.
 
 ## New ratings
 
@@ -10,6 +10,9 @@ No proposal was scored or re-scored in the last 21 days.
 
 ## In the queue, not scored yet
 
+- MR Herstal neemt maatregelen tegen koppel dat ouders voor 800.000 euro opgelicht zou hebben (2026-12-31)
+- Gentse hotels bezorgd: "Investeerders kopen steeds meer woningen op om er tot 15 hotelkamers in te maken" (2026-12-31)
+- Van Belgisch budgetmerk tot Congolees luxegoed: het opmerkelijke succes van Colruyt-huismerk Everyday (2026-12-31)
 - Gouden racket en 5,6 miljoen euro rijker: Lorenzo Musetti passeert langs de kassa na stunt tegen Novak Djokovic in Six Kings Slam in Saoedi-Arabië (2026-12-30)
 - Franse Grondwettelijke Raad keurt begroting voor 2027 grotendeels goed (2026-12-30)
 - Meer en meer huisartsen deconventioneren zich: bijna 60 procent overweegt officiële tarieven los te laten (2026-12-30)
@@ -22,9 +25,6 @@ No proposal was scored or re-scored in the last 21 days.
 - Netanyahu weigert residentie premier te verlaten: beveiliging nieuwe woning zou nog niet in orde zijn (2026-12-29)
 - Econoom Paul Jorion (80), die financiële crisis van 2008 voorspelde, overleden (2026-12-29)
 - Twee schippers veroordeeld voor botsing tussen zeilboten bij Ibiza waarbij Vlaamse Saskia (43) om het leven kwam (2026-12-29)
-- Na de ‘nee’ uit Bali staat N-VA voor beslissende keuze: ‘De Wever moet kleur bekennen’ (2026-12-29)
-- Allerlaatste poging én "voorbode van heel lelijke campagne"? Carl Devos analyseert 'nee' van Vooruit (2026-12-29)
-- 100.000 euro subsidie voor therapietuin in Leuven: "Overprikkelde jongeren kunnen hier tot rust komen" (2026-12-29)
 
 ## Method
 

@@ -1,2 +1,2 @@
 state_id,mode,last_tick_utc,last_unit_id,ticks_completed,proposals_scored,paused,notes
-main,analyse,2026-11-14T00:09:51Z,ing_aca6b31e14,46,34,no,tick 46 rejected ing_aca6b31e14 as noise; Knack process story on French-speaking autumn holiday vs budget talks; no instrument; no commit
+main,analyse,2026-12-31T15:01:20Z,ing_8c13705fd1,49,35,no,tick 49 rejected_noise ing_8c13705fd1; VRT budget-talks timeline is not a new instrument; no commit

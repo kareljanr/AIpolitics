@@ -504,3 +504,18 @@ Scheduler 019fa3e112ab still daily.
 - Public headline (queued 20 Oct 2026, keyword begroting|premie): the French-speaking autumn break puts extra pressure on the talks and “everything can still fail.” Knack body hit a human-verification wall and was not used. No bill, rate, envelope or new instrument.
 - ingest_queue status set to rejected_noise. No analysis memo, no proposals.csv row, recompute_pain.py not run.
 - loop_state: mode=analyse, ticks_completed=46, proposals_scored=34 unchanged, last_unit_id=ing_aca6b31e14, paused=no. No commit.
+## 2026-12-31T14:51:53Z — tick 47 — reject ing_f51b66555c
+- Unit ing_f51b66555c is a VRT NWS process explainer (Rik Arnoudt, 18 Dec 2026), not a Belgian policy proposal with an instrument.
+- Public text: caretaker PM De Wever wants a list of constitutional articles open to revision before possible early elections; political scientists debate delay versus a dissolution motion. No article list, bill, rate, or envelope is tabled in the piece. The NBB 6.4% of GDP deficit warning is context, not a proposal cost.
+- ingest_queue status set to rejected_noise. No analysis memo, no proposals.csv row, recompute_pain.py not run.
+- loop_state: mode=analyse, ticks_completed=47, proposals_scored=34 unchanged, last_unit_id=ing_f51b66555c, paused=no. No commit.
+## 2026-12-31T14:59:35Z — tick 48 — analyse prop_2026_gennez_cultuur_47m
+- Scored ing_4601b04b5a as prop_2026_gennez_cultuur_47m (Flemish culture envelope €47 million a year from 2027; Gennez / Vooruit inside the Flemish government; Belgium).
+- Scores: clown 4.0, genius 5.10, policy_index +1.10, recommendation amend, score_confidence medium, publish_ok yes.
+- Pain: annual saving €47 million, fiscal_is_saving yes; department table and Rekenhof both state €47.0 million. recompute_pain.py run.
+- loop_state: mode=analyse, ticks_completed=48, proposals_scored=35, last_unit_id=ing_4601b04b5a, paused=no. No commit.
+## 2026-12-31T15:01:20Z — tick 49 — reject ing_8c13705fd1
+- Unit ing_8c13705fd1 is a VRT NWS process timeline of the federal budget talks, not a Belgian policy proposal with an instrument.
+- Public text (Dumarey and Santens, published 18 Nov 2026, updated 25 Nov 2026): the budget deadline keeps slipping; mid-October De Wever drops the VAT reform that was MR's core objection; Vooruit remains the only party that finds the plans indigestible. The piece is an overview from last summer until now. The VAT reform is already scored as prop_2026_de_wever_btw_hervorming. No new bill, rate, or envelope.
+- ingest_queue status set to rejected_noise. No analysis memo, no proposals.csv row, recompute_pain.py not run.
+- loop_state: mode=analyse, ticks_completed=49, proposals_scored=35 unchanged, last_unit_id=ing_8c13705fd1, paused=no. No commit.
