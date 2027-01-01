@@ -534,3 +534,18 @@ Scheduler 019fa3e112ab still daily.
 - Scores: clown 4.0, genius 5.48, policy_index +1.48, recommendation amend, score_confidence medium, publish_ok yes.
 - Pain: multi-year expenditure saving €478.9 million, fiscal_is_saving yes; the €84.9 million receipt increase and the €500 million extra investment are excluded. Belasting-FTE -24685.6. recompute_pain.py run.
 - Knack body unread (human verification). City press 23 Nov 2026 and Belga/GVA adoption 14 Dec 2026 used. loop_state ticks_completed=52, proposals_scored=37, last_unit_id=ing_873c6ecb31, paused=no. No commit.
+## 2027-01-01T15:17:50Z — tick 53 — reject ing_08158282b7
+- Unit ing_08158282b7 is an HLN year-end podcast stocktake (Het Rapport van de Wetstraat) after the De Wever government fell, not a Belgian policy proposal.
+- Public lead (Nieuwskoppen and Beloud, 22 Dec 2026): no budget, no full government, and no state reform in sight; Van den Eynde and Lattrez take stock. The quoted line is that he leaves openings for people of good will. HLN body is behind a DPG consent wall and was not used. No bill, rate, envelope or euro.
+- ingest_queue status set to rejected_noise. No analysis memo, no proposals.csv row, recompute_pain.py not run.
+- loop_state: mode=analyse, ticks_completed=53, proposals_scored=37 unchanged, last_unit_id=ing_08158282b7, paused=no. No commit.
+## 2027-01-01T15:30:14Z — tick 54 — analyse prop_2026_vl_autokeuring_garage
+- Scored ing_e9ae7f4aba as prop_2026_vl_autokeuring_garage (Flemish voorontwerp opens vehicle inspection beyond exclusive zones, including garages, and unbundles driving exams; Belgium).
+- Scores: clown 3.5, genius 5.70, policy_index +2.20, recommendation amend, score_confidence medium, publish_ok yes.
+- Pain: annual exam-subsidy path €7,095,816 (2030) to €7,834,354 (2035), fiscal_is_saving no; Belasting-FTE 384.8. Certificate levy and IT capex kept out of the pain basis. recompute_pain.py run.
+- loop_state: mode=analyse, ticks_completed=54, proposals_scored=38, last_unit_id=ing_e9ae7f4aba, paused=no. No commit.
+## 2027-01-01T15:36:56Z — tick 55 — analyse prop_2026_ccb_ibz_5m
+- Scored ing_9d102367e4 as prop_2026_ccb_ibz_5m (CCB under Interior, national cyberhub label, plus €5 million operating funds; federal Belgium).
+- Scores: clown 3.5, genius 5.20, policy_index +1.70, recommendation amend, score_confidence medium, publish_ok yes.
+- Pain: stated €5 million, duration unknown, fiscal_is_saving no; Belasting-FTE 257.7. Base budget and reserve claims not used. recompute_pain.py run.
+- loop_state: mode=analyse, ticks_completed=55, proposals_scored=39, last_unit_id=ing_9d102367e4, paused=no. No commit.

@@ -1,2 +1,2 @@
 state_id,mode,last_tick_utc,last_unit_id,ticks_completed,proposals_scored,paused,notes
-main,analyse,2027-01-01T00:08:17Z,ing_873c6ecb31,52,37,no,tick 52 scored ing_873c6ecb31 as prop_2026_antwerpen_mjp_563m; Antwerp MJP package; no commit
+main,analyse,2027-01-01T15:36:56Z,ing_9d102367e4,55,39,no,tick 55 scored ing_9d102367e4 as prop_2026_ccb_ibz_5m; CCB to Interior plus €5m; no commit

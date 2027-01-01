@@ -2,14 +2,19 @@
 
 New and recently re-scored proposals. The all-time lists stay in [leaderboard_clowns.md](leaderboard_clowns.md) and [leaderboard_genius.md](leaderboard_genius.md).
 
-Scored in the last 21 days: **1**. Still open in the queue: **704**.
+Scored in the last 21 days: **2**. Still open in the queue: **705**.
 
 ## New ratings
 
+- **Antwerp MJP amendment: €563.8m package 2027-2031** — clown 4.0 / genius 5.48 (index 1.48, medium) — Schepencollege Stad Antwerpen · adopted · local · [memo](../analyses/prop_2026_antwerpen_mjp_563m.md)
 - **Flemish culture savings of €47 million a year from 2027** — clown 4.0 / genius 5.10 (index 1.10, medium) — Caroline Gennez · tabled · flanders · [memo](../analyses/prop_2026_gennez_cultuur_47m.md)
 
 ## In the queue, not scored yet
 
+- Dit verandert vanaf 1 januari: loonsstijging met 4,35 procent, duurdere dienstencheques en nieuwe Vlaamse verkeersbelasting (2027-01-01)
+- Strenge wet van kracht in Verenigd Koninkrijk: iedereen geboren na 2008 mag nooit meer tabak kopen (2027-01-01)
+- Pensioenhervorming gaat nu echt van start: wat verandert er nu concreet voor jou? (2027-01-01)
+- "Arizona-coalitie is nu echt wel dood en begraven": Verkiezingen dan maar? Of zijn er nog opties? (2027-01-01)
 - In dit dierenpension kunnen honden rustig oudjaar vieren, ver weg van het vuurwerk: “Om middernacht zitten wij hier op de speelweide te klinken” (2026-12-31)
 - VS-ambassadeur Bill White bereid om toegang voor Belgen tot de VS te versoepelen (2026-12-31)
 - Wie huis verhuurt tijdens Tomorrowland, moet in Rumst minstens 600 euro belasting betalen (2026-12-31)
@@ -21,10 +26,6 @@ Scored in the last 21 days: **1**. Still open in the queue: **704**.
 - Meer en meer huisartsen deconventioneren zich: bijna 60 procent overweegt officiële tarieven los te laten (2026-12-30)
 - Bij N-VA kijkt niet iedereen reikhalzend uit naar vervroegde verkiezingen (2026-12-30)
 - Tarieven bij Brusselse vervoersmaatschappij MIVB stijgen op 1 februari (2026-12-30)
-- Vlaamse Visveiling ziet aanvoer en omzet dalen in Zeebrugge en Oostende: zeekat, pijlinktvis en octopus meest gevangen in 2026 (2026-12-30)
-- Antibiotica voortaan per pilletje: waarom zijn apothekers bezorgd en hoe doen onze buurlanden het? (2026-12-30)
-- Doorstart van Arizona of vervroegde verkiezingen? "We gaan naar verkiezingen, de vraag is alleen wanneer" (2026-12-30)
-- Centrum voor Cybersecurity komt onder bevoegdheid van minister van Binnenlandse Zaken en krijgt 5 miljoen euro extra (2026-12-30)
 
 ## Method
 
