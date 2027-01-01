@@ -2,19 +2,21 @@
 
 New and recently re-scored proposals. The all-time lists stay in [leaderboard_clowns.md](leaderboard_clowns.md) and [leaderboard_genius.md](leaderboard_genius.md).
 
-Scored in the last 21 days: **2**. Still open in the queue: **705**.
+Scored in the last 21 days: **4**. Still open in the queue: **702**.
 
 ## New ratings
 
+- **Move CCB under Interior, name it national cyberhub, add €5 million** — clown 3.5 / genius 5.20 (index 1.70, medium) — Bernard Quintin · announced · federal · [memo](../analyses/prop_2026_ccb_ibz_5m.md)
+- **Open Flemish vehicle inspection beyond exclusive zones, including garages, and unbundle driving exams** — clown 3.5 / genius 5.70 (index 2.20, medium) — Annick De Ridder · announced · flanders · [memo](../analyses/prop_2026_vl_autokeuring_garage.md)
 - **Antwerp MJP amendment: €563.8m package 2027-2031** — clown 4.0 / genius 5.48 (index 1.48, medium) — Schepencollege Stad Antwerpen · adopted · local · [memo](../analyses/prop_2026_antwerpen_mjp_563m.md)
 - **Flemish culture savings of €47 million a year from 2027** — clown 4.0 / genius 5.10 (index 1.10, medium) — Caroline Gennez · tabled · flanders · [memo](../analyses/prop_2026_gennez_cultuur_47m.md)
 
 ## In the queue, not scored yet
 
-- Dit verandert vanaf 1 januari: loonsstijging met 4,35 procent, duurdere dienstencheques en nieuwe Vlaamse verkeersbelasting (2027-01-01)
 - Strenge wet van kracht in Verenigd Koninkrijk: iedereen geboren na 2008 mag nooit meer tabak kopen (2027-01-01)
 - Pensioenhervorming gaat nu echt van start: wat verandert er nu concreet voor jou? (2027-01-01)
 - "Arizona-coalitie is nu echt wel dood en begraven": Verkiezingen dan maar? Of zijn er nog opties? (2027-01-01)
+- Dit verandert vanaf 1 januari: loonsstijging met 4,35 procent, duurdere dienstencheques en nieuwe Vlaamse verkeersbelasting (2027-01-01)
 - In dit dierenpension kunnen honden rustig oudjaar vieren, ver weg van het vuurwerk: “Om middernacht zitten wij hier op de speelweide te klinken” (2026-12-31)
 - VS-ambassadeur Bill White bereid om toegang voor Belgen tot de VS te versoepelen (2026-12-31)
 - Wie huis verhuurt tijdens Tomorrowland, moet in Rumst minstens 600 euro belasting betalen (2026-12-31)
