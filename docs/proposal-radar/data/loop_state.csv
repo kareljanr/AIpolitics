@@ -1,2 +1,2 @@
 state_id,mode,last_tick_utc,last_unit_id,ticks_completed,proposals_scored,paused,notes
-main,analyse,2026-12-31T15:01:20Z,ing_8c13705fd1,49,35,no,tick 49 rejected_noise ing_8c13705fd1; VRT budget-talks timeline is not a new instrument; no commit
+main,analyse,2027-01-01T00:08:17Z,ing_873c6ecb31,52,37,no,tick 52 scored ing_873c6ecb31 as prop_2026_antwerpen_mjp_563m; Antwerp MJP package; no commit

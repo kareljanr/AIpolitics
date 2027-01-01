@@ -2,14 +2,17 @@
 
 New and recently re-scored proposals. The all-time lists stay in [leaderboard_clowns.md](leaderboard_clowns.md) and [leaderboard_genius.md](leaderboard_genius.md).
 
-Scored in the last 21 days: **0**. Still open in the queue: **704**.
+Scored in the last 21 days: **1**. Still open in the queue: **704**.
 
 ## New ratings
 
-No proposal was scored or re-scored in the last 21 days.
+- **Flemish culture savings of €47 million a year from 2027** — clown 4.0 / genius 5.10 (index 1.10, medium) — Caroline Gennez · tabled · flanders · [memo](../analyses/prop_2026_gennez_cultuur_47m.md)
 
 ## In the queue, not scored yet
 
+- In dit dierenpension kunnen honden rustig oudjaar vieren, ver weg van het vuurwerk: “Om middernacht zitten wij hier op de speelweide te klinken” (2026-12-31)
+- VS-ambassadeur Bill White bereid om toegang voor Belgen tot de VS te versoepelen (2026-12-31)
+- Wie huis verhuurt tijdens Tomorrowland, moet in Rumst minstens 600 euro belasting betalen (2026-12-31)
 - MR Herstal neemt maatregelen tegen koppel dat ouders voor 800.000 euro opgelicht zou hebben (2026-12-31)
 - Gentse hotels bezorgd: "Investeerders kopen steeds meer woningen op om er tot 15 hotelkamers in te maken" (2026-12-31)
 - Van Belgisch budgetmerk tot Congolees luxegoed: het opmerkelijke succes van Colruyt-huismerk Everyday (2026-12-31)
@@ -22,9 +25,6 @@ No proposal was scored or re-scored in the last 21 days.
 - Antibiotica voortaan per pilletje: waarom zijn apothekers bezorgd en hoe doen onze buurlanden het? (2026-12-30)
 - Doorstart van Arizona of vervroegde verkiezingen? "We gaan naar verkiezingen, de vraag is alleen wanneer" (2026-12-30)
 - Centrum voor Cybersecurity komt onder bevoegdheid van minister van Binnenlandse Zaken en krijgt 5 miljoen euro extra (2026-12-30)
-- Netanyahu weigert residentie premier te verlaten: beveiliging nieuwe woning zou nog niet in orde zijn (2026-12-29)
-- Econoom Paul Jorion (80), die financiële crisis van 2008 voorspelde, overleden (2026-12-29)
-- Twee schippers veroordeeld voor botsing tussen zeilboten bij Ibiza waarbij Vlaamse Saskia (43) om het leven kwam (2026-12-29)
 
 ## Method
 

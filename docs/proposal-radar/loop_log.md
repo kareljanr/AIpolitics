@@ -519,3 +519,18 @@ Scheduler 019fa3e112ab still daily.
 - Public text (Dumarey and Santens, published 18 Nov 2026, updated 25 Nov 2026): the budget deadline keeps slipping; mid-October De Wever drops the VAT reform that was MR's core objection; Vooruit remains the only party that finds the plans indigestible. The piece is an overview from last summer until now. The VAT reform is already scored as prop_2026_de_wever_btw_hervorming. No new bill, rate, or envelope.
 - ingest_queue status set to rejected_noise. No analysis memo, no proposals.csv row, recompute_pain.py not run.
 - loop_state: mode=analyse, ticks_completed=49, proposals_scored=35 unchanged, last_unit_id=ing_8c13705fd1, paused=no. No commit.
+## 2026-12-31T23:53:46Z — tick 50 — analyse prop_2026_vl_onthaalouders_84m
+- Scored ing_72c26128dc as prop_2026_vl_onthaalouders_84m (Flemish reversal of the €8.4 million sui-generis onthaalouder contribution-discount cut; Belgium; press-only).
+- Scores: clown 4.5, genius 4.40, policy_index -0.10, recommendation amend, score_confidence weak, publish_ok needs_human.
+- Pain: annual cost €8.4 million, the forgone saving, fiscal_is_saving no; Belasting-FTE 433.0; recompute_pain.py run.
+- loop_state: mode=analyse, ticks_completed=50, proposals_scored=36, last_unit_id=ing_72c26128dc, paused=no. No commit.
+## 2027-01-01T00:00:14Z — tick 51 — reject ing_43ce32f0dc
+- Unit ing_43ce32f0dc is a Knack opinion by Herman Matthijs (4 Dec 2026), not a Belgian policy proposal with an instrument.
+- Public text (Wayback 6 Dec 2026): ten remarks on De Wever's plan to finish the budget talks in a conclave. He prefers a 2027-only budget over a three-year table, and cites the Monitoringcomité gap (federal search of €8.4 billion, €700 million extra deficit, EU own resources up to €3 billion from 2028) as context. No bill, rate, or envelope he tables. The multi-year path is already prop_2026_de_wever_10mrd_2029.
+- ingest_queue status set to rejected_noise. No analysis memo, no proposals.csv row, recompute_pain.py not run.
+- loop_state: mode=analyse, ticks_completed=51, proposals_scored=36 unchanged, last_unit_id=ing_43ce32f0dc, paused=no. No commit.
+## 2027-01-01T00:08:17Z — tick 52 — analyse prop_2026_antwerpen_mjp_563m
+- Scored ing_873c6ecb31 as prop_2026_antwerpen_mjp_563m (Antwerp council amendment of the 2026-2031 meerjarenplan; local Belgium; N-VA and Vooruit).
+- Scores: clown 4.0, genius 5.48, policy_index +1.48, recommendation amend, score_confidence medium, publish_ok yes.
+- Pain: multi-year expenditure saving €478.9 million, fiscal_is_saving yes; the €84.9 million receipt increase and the €500 million extra investment are excluded. Belasting-FTE -24685.6. recompute_pain.py run.
+- Knack body unread (human verification). City press 23 Nov 2026 and Belga/GVA adoption 14 Dec 2026 used. loop_state ticks_completed=52, proposals_scored=37, last_unit_id=ing_873c6ecb31, paused=no. No commit.
