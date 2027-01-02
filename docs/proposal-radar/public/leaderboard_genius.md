@@ -4,7 +4,7 @@ Highest **genius_score** among scored proposals (medium/strong confidence).
 Genius is rare — solid reforms often land mid-high, not 9–10.
 Rubric: [docs/09-proposal-radar.md](../../09-proposal-radar.md)
 
-Last refresh: 2027-01-01 23:59 UTC
+Last refresh: 2027-01-02 13:59 UTC
 
 | Rank | Genius | Clown | Index | Belasting-FTE | Nettoloon-jaren | Werkminuten | Title | Memo |
 |------|-------:|------:|------:|--------------:|----------------:|------------:|-------|------|

@@ -2,7 +2,7 @@
 
 New and recently re-scored proposals. The all-time lists stay in [leaderboard_clowns.md](leaderboard_clowns.md) and [leaderboard_genius.md](leaderboard_genius.md).
 
-Scored in the last 21 days: **4**. Still open in the queue: **702**.
+Scored in the last 21 days: **4**. Still open in the queue: **704**.
 
 ## New ratings
 
@@ -13,6 +13,8 @@ Scored in the last 21 days: **4**. Still open in the queue: **702**.
 
 ## In the queue, not scored yet
 
+- Kleinste bank van België haalt diensten offline uit vrees voor cyberaanvallen (2027-01-02)
+- Waarom Turnhout niet rijker of groter is: de gevolgen van de mislukte fusie 50 jaar geleden (2027-01-02)
 - Strenge wet van kracht in Verenigd Koninkrijk: iedereen geboren na 2008 mag nooit meer tabak kopen (2027-01-01)
 - Pensioenhervorming gaat nu echt van start: wat verandert er nu concreet voor jou? (2027-01-01)
 - "Arizona-coalitie is nu echt wel dood en begraven": Verkiezingen dan maar? Of zijn er nog opties? (2027-01-01)
@@ -26,8 +28,6 @@ Scored in the last 21 days: **4**. Still open in the queue: **702**.
 - Gouden racket en 5,6 miljoen euro rijker: Lorenzo Musetti passeert langs de kassa na stunt tegen Novak Djokovic in Six Kings Slam in Saoedi-Arabië (2026-12-30)
 - Franse Grondwettelijke Raad keurt begroting voor 2027 grotendeels goed (2026-12-30)
 - Meer en meer huisartsen deconventioneren zich: bijna 60 procent overweegt officiële tarieven los te laten (2026-12-30)
-- Bij N-VA kijkt niet iedereen reikhalzend uit naar vervroegde verkiezingen (2026-12-30)
-- Tarieven bij Brusselse vervoersmaatschappij MIVB stijgen op 1 februari (2026-12-30)
 
 ## Method
 
